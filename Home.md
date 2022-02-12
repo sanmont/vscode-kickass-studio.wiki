@@ -1,5 +1,5 @@
-Welcome to the vscode-kickass-studio wiki!
+## Welcome to the vscode-kickass-studio wiki!
 
 How to configure kickass-studio
 
-How to enable flatpak VICE for debugging
+[Enabling flatpak version of VICE for debugging](../Enabling-flatpak-VICE-for-debugging)
