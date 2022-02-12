@@ -1,0 +1,1 @@
+If you are on a distro of linux that distributes Vice packaged as a flatpak app, chances are that networking has been disabled for Vice. That means that kick-ass studio is unable to connect to vice in order to debug programs. An easy way to fix this is to install [Flatseal](https://flathub.org/apps/details/com.github.tchx84.Flatseal) and enable network for vice.
